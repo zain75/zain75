@@ -8,7 +8,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/zainulabdinofficial/"><img src="https://img.shields.io/badge/LinkedIn-zainulabdinofficial-0A66C2?style=flat" alt="LinkedIn"></a>
   <a href="mailto:thezainf7@gmail.com"><img src="https://img.shields.io/badge/Email-thezainf7%40gmail.com-EA4335?style=flat" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open_to-full--time_roles_%26_6--month_internships_in_France-2EA44F?style=flat" alt="6-month internships in France">
+  <img src="https://img.shields.io/badge/Open_to-6--month_internship_in_France-2EA44F?style=flat" alt="Open to a 6-month internship in France">
 </p>
 
 ---
@@ -21,7 +21,7 @@ So I come at security as someone who has built and maintained real sites under r
 - 🛠️ **Development:** WordPress, WooCommerce and Shopify sites, PHP, JavaScript and Angular, deployed and maintained on Linux servers
 - ☁️ **Identity and cloud:** IAM with Okta (SSO, MFA), AWS security
 - 📋 **Governance:** risk analysis, GDPR and ISO 27001 fundamentals from my EPITA coursework
-- 🎯 **Currently:** looking for a full-time web or security role in France, or a 6-month cybersecurity internship (Paris, hybrid or remote)
+- 🎯 **Currently:** looking for a 6-month cybersecurity internship in France, and open to full-time web or security roles (Paris, hybrid or remote)
 - 🌍 **Languages:** English (C1), French (B1), Urdu (native)
 
 ## Focus areas
