@@ -1,48 +1,59 @@
-# Hi, I'm Zain 👋
+<h1 align="center">Zain ul Abdin</h1>
 
-Web developer based in Paris, currently doing an MSc in Computer Security at EPITA.
+<p align="center">
+  <b>Full-stack web developer with a focus on security</b><br>
+  Paris, France · MSc Computer Security at EPITA
+</p>
 
-📍 Paris, France &nbsp;·&nbsp; 💼 7+ years in web development &nbsp;·&nbsp; 🎓 MSc Computer Security, EPITA &nbsp;·&nbsp; 🗣️ English (C1), French (B1), Urdu
-
-[LinkedIn](https://www.linkedin.com/in/zainulabdinofficial/) · [thezainf7@gmail.com](mailto:thezainf7@gmail.com)
-
-> [!NOTE]
-> **Open to work:** I'm looking for a full-time role in France in web development or security, and ideally a job that needs both. I'm based in Paris and happy to work on-site, hybrid or remote.
+<p align="center">
+  <a href="https://www.linkedin.com/in/zainulabdinofficial/"><img src="https://img.shields.io/badge/LinkedIn-zainulabdinofficial-0A66C2?style=flat" alt="LinkedIn"></a>
+  <a href="mailto:thezainf7@gmail.com"><img src="https://img.shields.io/badge/Email-thezainf7%40gmail.com-EA4335?style=flat" alt="Email"></a>
+  <img src="https://img.shields.io/badge/Open_to-full--time_roles_in_France-2EA44F?style=flat" alt="Open to full-time roles in France">
+</p>
 
 ---
 
-I've been building and looking after websites for more than seven years, for companies in Pakistan and the US: business sites, travel platforms, online stores and service apps. Most of that work was in WordPress, Shopify, PHP and JavaScript, but it rarely stopped at the code. I usually designed the interface in Figma, set up and ran the Linux servers, handled deployments, and kept an eye on performance, SEO and analytics.
+I've spent more than seven years building and running websites for companies in Pakistan and the US, mostly with WordPress, Shopify, PHP and JavaScript. On most of those projects I was also the person keeping things secure: hardening the servers, setting up HTTPS, controlling access to production and watching for vulnerabilities. That's what brought me to Paris to study computer security properly at EPITA.
 
-On most of those projects I was also the one keeping things secure: hardening servers, setting up HTTPS, controlling who had access to what, and watching for vulnerabilities. That side of the job is what led me to study computer security properly at EPITA.
+So I come at security as someone who has built and maintained real sites under real deadlines. I can ship the site, and I can also tell you where it's likely to break.
 
-What I bring to a team is a developer's understanding of how websites are actually built and run, combined with a security mindset. I can ship the site and also tell you where it's likely to break.
+- 🔐 **Security:** web application testing (OWASP Top 10), server and CMS hardening, vulnerability management, log monitoring with Splunk
+- 🛠️ **Development:** WordPress, WooCommerce and Shopify sites, PHP, JavaScript and Angular, deployed and maintained on Linux servers
+- 📋 **Governance:** IAM, risk analysis, GDPR and ISO 27001 fundamentals from my EPITA coursework
+- 🎯 **Currently:** looking for a full-time web or security role in France (Paris, hybrid or remote)
+- 🌍 **Languages:** English (C1), French (B1), Urdu (native)
 
-## Experience
+## Focus areas
+
+| Offensive | Defensive | Build |
+|---|---|---|
+| Web app testing (OWASP Top 10) | Linux and CMS hardening | WordPress · WooCommerce · Shopify |
+| SQL injection and XSS | Vulnerability management | PHP · JavaScript · TypeScript |
+| Penetration testing in my lab | Log monitoring with Splunk SIEM | Angular · Tailwind · Bootstrap |
+| Network recon with Nmap | HTTPS/TLS and access control | MySQL · REST APIs |
+| Traffic analysis with Wireshark | Firewalls, VPN, network segmentation | Linux servers · hosting · deployment |
+| Kali Linux | Incident response (basics) | Figma · SEO · Google Analytics |
+
+<img src="https://skillicons.dev/icons?i=wordpress,php,js,ts,angular,html,css,tailwind,mysql,linux,git,docker,kali,figma&perline=14" alt="WordPress, PHP, JavaScript, TypeScript, Angular, HTML, CSS, Tailwind, MySQL, Linux, Git, Docker, Kali Linux, Figma">
+
+## Selected work
+
+**Production websites at TransData Int.** (2022–2025). I built and maintained several production websites and ran the Linux servers behind them. Security was part of the job: server hardening, HTTPS on every site, tight access to production, vulnerability monitoring, and fixing incidents when something went down. *(Client work, not public.)*
+
+**Websites and online stores for Masai Cloud** (2021–2024). WordPress and Shopify sites for a US company, built remotely with a team spread across time zones. I handled hosting and deployments, and secured each site with configuration hardening, HTTPS and access control. *(Client work, not public.)*
+
+**Web and network security project, EPITA.** I tested web applications against the OWASP Top 10, mainly SQL injection and XSS, and wrote remediation recommendations for what I found. The project also covered traffic analysis in Wireshark and network mapping with Nmap.
+
+**Home security lab.** A few virtual machines on a segmented network, with Kali Linux and Splunk SIEM. I use it to practise hardening, penetration testing and log monitoring, alongside the offensive and defensive paths on TryHackMe.
+
+## Background
 
 - **Senior Web Developer & Designer**, TransData Int., Lahore (2022–2025)
 - **Webmaster**, Masai Cloud, Florida, remote and part-time (2021–2024)
 - **Web Developer & Designer**, Fork Freight, Islamabad (2021–2022)
 - **WordPress Developer**, Pixector International, Lahore (2017–2021)
-
-## Education
-
-- **MSc Computer Security**, EPITA, Paris (2025–2027, in progress)
+- **MSc Computer Security**, EPITA, Paris (2025–2027, in progress). Coursework includes systems and network security, web security, IAM, cloud security (AWS), encryption and PKI, digital forensics and reverse engineering.
 - **Bachelor's in Information and Communication Technology**, University of Management and Technology, Lahore (2016–2020)
-
-## Security work
-
-For a project at EPITA I tested web applications against the OWASP Top 10, mainly SQL injection and XSS, and wrote up how to fix what I found. The same project covered traffic analysis in Wireshark and network mapping with Nmap.
-
-At home I run a small lab with a few virtual machines on a segmented network, Kali Linux and Splunk. I use it to practise hardening, penetration testing and reading logs. I'm also working through the offensive and defensive paths on TryHackMe.
-
-## Tools I use
-
-<img src="https://skillicons.dev/icons?i=wordpress,php,js,ts,angular,html,css,tailwind,mysql,linux,git,docker,kali,figma&perline=14" alt="WordPress, PHP, JavaScript, TypeScript, Angular, HTML, CSS, Tailwind, MySQL, Linux, Git, Docker, Kali Linux, Figma">
-
-- **Web:** WordPress, WooCommerce, Shopify, Elementor, PHP, JavaScript, TypeScript, Angular, HTML, CSS, Tailwind, Bootstrap, MySQL
-- **Servers:** Linux, Git, hosting and deployment, some Docker
-- **Security:** Kali Linux, Nmap, Wireshark, Splunk, OWASP Top 10
-- **Design and analytics:** Figma, Google Analytics, SEO
 
 ## Let's talk
 
