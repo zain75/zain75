@@ -1,7 +1,7 @@
 <h1 align="center">Zain ul Abdin</h1>
 
 <p align="center">
-  <b>Full-stack web developer with a focus on security</b><br>
+  <b>Cybersecurity engineer & full-stack developer</b><br>
   Paris, France · MSc Computer Security at EPITA
 </p>
 
